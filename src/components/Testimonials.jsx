@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 
-/* {{TESTIMONIALS}} */
 const TESTIMONIALS = [
   {
     name: 'Sarah Johnson',

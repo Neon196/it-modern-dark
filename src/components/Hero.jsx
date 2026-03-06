@@ -16,11 +16,11 @@ export default function Hero() {
         </div>
 
         <h1 className="font-display mb-8 max-w-4xl text-5xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-6xl md:text-7xl">
-          {'{{HERO_HEADLINE}}'}
+          Next-Gen IT Solutions for Modern Enterprises
         </h1>
 
         <p className="mb-10 max-w-2xl text-lg text-gray-300 sm:text-xl">
-          {'{{HERO_SUBTITLE}}'}
+          We deliver cutting-edge technology solutions that drive innovation, enhance security, and accelerate your digital transformation journey.
         </p>
 
         <div className="flex flex-col gap-4 sm:flex-row sm:gap-6">
@@ -28,13 +28,13 @@ export default function Hero() {
             href="#services"
             className="flex h-12 min-w-[180px] items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-bg-dark shadow-lg shadow-primary/20 transition-all hover:-translate-y-1 hover:brightness-110"
           >
-            {'{{CTA_PRIMARY}}'}
+            Get Started
           </a>
           <a
             href="#contact"
             className="flex h-12 min-w-[180px] items-center justify-center gap-2 rounded-lg border border-secondary/30 bg-secondary/5 px-8 text-base font-bold text-secondary backdrop-blur-sm transition-all hover:-translate-y-1 hover:bg-secondary/10 hover:border-secondary hover:text-white"
           >
-            <span>{'{{CTA_SECONDARY}}'}</span>
+            <span>Learn More</span>
             <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
           </a>
         </div>

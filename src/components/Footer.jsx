@@ -28,7 +28,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-gray-400">
-              {'{{FOOTER_TAGLINE}}'}
+              Empowering businesses with innovative technology solutions. Your trusted partner for digital transformation and IT excellence.
             </p>
             <div className="mt-6 flex items-center gap-4">
               <a href={'mailto:{{EMAIL}}'} className="text-gray-400 hover:text-secondary transition-colors">

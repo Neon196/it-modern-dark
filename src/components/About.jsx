@@ -11,7 +11,7 @@ export default function About() {
               {'{{COMPANY_NAME}}'}
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-gray-300">
-              {'{{ABOUT_US}}'}
+              With over a decade of experience in enterprise IT, we partner with businesses to modernize their technology infrastructure. Our team of certified experts specializes in cloud migration, cybersecurity, AI integration, and custom software development — delivering solutions that scale with your ambitions.
             </p>
             <div className="mt-10 grid grid-cols-2 gap-8 sm:grid-cols-3">
               <div>

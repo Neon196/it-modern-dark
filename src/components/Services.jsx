@@ -1,4 +1,3 @@
-/* {{SERVICES}} */
 const SERVICES = [
   {
     icon: 'psychology',

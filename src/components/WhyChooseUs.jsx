@@ -1,4 +1,3 @@
-/* {{WHY_CHOOSE_US}} */
 const WHY_CHOOSE_US = [
   {
     icon: 'speed',

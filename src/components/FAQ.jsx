@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 
-/* {{FAQ}} */
 const FAQ_ITEMS = [
   {
     question: 'What industries do you serve?',

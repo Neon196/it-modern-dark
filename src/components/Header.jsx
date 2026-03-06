@@ -44,7 +44,7 @@ export default function Header() {
             href="#contact"
             className="hidden lg:inline-flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-bg-dark shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5 hover:brightness-110"
           >
-            {'{{CTA_PRIMARY}}'}
+            Get Started
           </a>
 
           <button
@@ -77,7 +77,7 @@ export default function Header() {
               className="flex h-10 items-center justify-center rounded-lg bg-primary text-sm font-bold text-bg-dark mt-2"
               onClick={() => setMobileMenuOpen(false)}
             >
-              {'{{CTA_PRIMARY}}'}
+              Get Started
             </a>
           </nav>
         </div>

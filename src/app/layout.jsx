@@ -3,13 +3,13 @@ import Footer from '@/components/Footer'
 import './globals.css'
 
 export const metadata = {
-  title: '{{META_TITLE}}',
-  description: '{{META_DESCRIPTION}}',
+  title: '{{COMPANY_NAME}} - Next-Gen IT Solutions for Modern Enterprises',
+  description: '{{COMPANY_NAME}} delivers cutting-edge IT solutions including cloud integration, cybersecurity, AI, and custom software development for modern enterprises.',
   keywords: ['IT Services', 'Technology', 'Cloud Solutions', 'Cybersecurity'],
   authors: [{ name: '{{COMPANY_NAME}}' }],
   openGraph: {
-    title: '{{META_TITLE}}',
-    description: '{{META_DESCRIPTION}}',
+    title: '{{COMPANY_NAME}} - Next-Gen IT Solutions for Modern Enterprises',
+    description: '{{COMPANY_NAME}} delivers cutting-edge IT solutions including cloud integration, cybersecurity, AI, and custom software development for modern enterprises.',
     type: 'website',
     images: ['/og-image.png'],
   },

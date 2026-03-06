@@ -18,7 +18,7 @@ export default function CTA() {
             href="#contact"
             className="flex h-12 min-w-[200px] items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-bg-dark shadow-lg shadow-primary/20 transition-all hover:-translate-y-1 hover:brightness-110"
           >
-            {'{{CTA_PRIMARY}}'}
+            Get Started
           </a>
           <a
             href={'mailto:{{EMAIL}}'}
