@@ -1,0 +1,19 @@
+{
+  "id": "it-modern-dark",
+  "name": "Modern Dark IT",
+  "niche": "it",
+  "description": "Sleek dark-themed template for IT service companies",
+  "features": ["Animated hero", "Service cards", "Testimonial slider", "Contact form"],
+  "previewUrl": "preview.png",
+  "placeholders": {
+    "text": [
+      "COMPANY_NAME", "DOMAIN", "EMAIL", "PHONE", "ADDRESS",
+      "PRIMARY_COLOR", "SECONDARY_COLOR", "YEAR",
+      "HERO_HEADLINE", "HERO_SUBTITLE", "ABOUT_US",
+      "CTA_PRIMARY", "CTA_SECONDARY", "META_TITLE",
+      "META_DESCRIPTION", "FOOTER_TAGLINE"
+    ],
+    "arrays": ["SERVICES", "WHY_CHOOSE_US", "TESTIMONIALS", "FAQ"],
+    "assets": ["logo.png", "favicon.ico", "og-image.png"]
+  }
+}
